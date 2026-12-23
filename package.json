@@ -1,0 +1,15 @@
+{
+  "name": "todus-local-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mock + brute local en Node, sin dependencias",
+  "scripts": {
+    "mock": "node mock.js",
+    "brute": "node brute.js",
+    "brute:smoke": "START=0 END=999 node brute.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
